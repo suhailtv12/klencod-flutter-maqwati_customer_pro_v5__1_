@@ -1,0 +1,30 @@
+name: maqwati_customer_pro_v3
+description: تطبيق مقوتي (MAQWATI) للعملاء - مربوط مباشرة بلوحة التحكم عبر Supabase مع تتبع Google Maps.
+publish_to: 'none'
+version: 3.0.0+3
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  provider: ^6.1.2
+  google_fonts: ^6.2.1
+  http: any
+  intl: any
+  supabase_flutter: ^2.8.0
+  google_maps_flutter: ^2.9.0
+  geolocator: ^13.0.1
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
